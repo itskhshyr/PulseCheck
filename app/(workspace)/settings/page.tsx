@@ -1,5 +1,5 @@
-﻿import { WorkspacePlaceholder } from "@/components/dashboard/WorkspacePlaceholder";
+﻿import SettingsPage from "@/components/dashboard/SettingsPage";
 
 export default function SettingsRoute() {
-  return <WorkspacePlaceholder title="Settings" description="Manage your PulseCheck workspace preferences." />;
+  return <SettingsPage />;
 }
