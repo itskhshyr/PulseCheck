@@ -1,4 +1,4 @@
-﻿"use client";
+"use client";
 
 import { useState } from "react";
 import { Bell, Plus } from "lucide-react";
@@ -30,7 +30,7 @@ export default function DashboardPage() {
   const [showAudit, setShowAudit] = useState(false);
 
   return (
-    <main className="mx-auto max-w-[1440px] p-4 sm:p-6 lg:p-8">
+    <main className="w-full p-4 sm:p-6 lg:p-8">
       <header className="mb-6 flex items-center justify-between gap-4 border-b border-indigo-100 pb-5">
         <div>
           <h1 className="text-xl font-bold tracking-tight sm:text-2xl">Hi, Khashayar! 👋</h1>

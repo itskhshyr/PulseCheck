@@ -1,4 +1,4 @@
-﻿import type { Metadata } from "next";
+import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 import { QueryProvider } from "@/providers/query-provider";
@@ -25,7 +25,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
     >
         <QueryProvider>
-        <body className="min-h-full flex flex-col items-center justify-center">{children}</body>
+        <body className="min-h-full flex flex-col">{children}</body>
 
         </QueryProvider>
     </html>
